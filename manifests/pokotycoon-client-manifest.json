@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.01-trade-quantity",
+  "version": "2026.12.01-solo-easel",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026120102,
-  "issuedAtUtc": "2026-12-01T05:46:17Z",
+  "sequence": 2026120103,
+  "issuedAtUtc": "2026-12-01T10:18:27Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "악기 1.2.4 혼자 합주(내 곡 2~3개 겹치기 → 같이 공연), 이젤 0.2.5 칸 선·장 번호 표시 개선. 합주 및 이젤 타격 방지는 대응 서버 모드·플러그인 적용 필요. 위키 서식지·거래 수량 개선 본체, 글꼴·음원·UI·리소스팩은 그대로 보존. 게임과 런처를 완전히 종료 후 다시 실행하세요.",
     "거래 화면 선표시와 한 묶음 수량 입력 추가: 우클릭으로 숫자·±1·±10·절반·전부 선택, 내 좌판은 남길 수량 조정. 여러 묶음 합산 없음. 새 수량 기능은 서버 tradeweb2 다음 재시작 적용 후 사용 가능하며 구 서버는 기존 좌클릭 거래 유지. 3초 확인 및 제안 변경 시 양쪽 준비 해제 유지. 기존 위키·글꼴·주소 처리·내장 모드·별도 모드·리소스팩 그대로, 스토리 제외. 게임과 런처를 완전히 종료하고 다시 실행하세요.",
     "위키 서식지 표시·안전 거래 WebGUI 추가, 거래 배경을 메인 메뉴와 같은 전체 반투명으로 통일. 수동설치에서 사용자 실행 확인한 동일 본체. 거래 웹 화면은 대응 서버 적용 후 메인 메뉴를 한 번 열고 이용하세요. 기존 글꼴·주소 처리·내장 모드·외부 UI·악기 1.2.3·이젤 0.2.4·리소스팩 유지, 스토리 제외. 게임과 런처를 완전히 종료한 뒤 다시 실행하세요.",
     "WebGUI 주소 처리 정규식 오류 수정. 수동설치에서 사용자 동작 확인한 동일 클라이언트. 스토리 모드 제외 상태 유지, 기존 치장 UI·악기·음악·리소스 및 다른 모드 보존. 게임과 런처를 완전히 종료한 뒤 다시 실행하세요.",
@@ -226,9 +227,9 @@
     },
     {
       "path": "pokotycoon_instruments-1.1.1.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-instruments-1.2.3-20261111/pokotycoon_instruments-1.1.1.jar",
-      "sha256": "494787106fb0bf530d2b00dc262cd52e5109894f625496a58b37a31ce61a659b",
-      "size": 22230166,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-solo-easel-20261201/pokotycoon_instruments-1.1.1.jar",
+      "sha256": "e2c8136e0902c355bf5b117708fb3ce56f49613b4432594ab58ca657df098f28",
+      "size": 22234359,
       "required": true
     },
     {
@@ -241,9 +242,9 @@
     {
       "path": "pokotycoon_easel-0.2.1.jar",
       "required": true,
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-winter-rogue-easel-20261124/pokotycoon_easel-0.2.1.jar",
-      "sha256": "2ff4241968955c52aaa6653c189ebc54b1b34d07877ce9d67525bf6670c4c4c6",
-      "size": 1161047
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-solo-easel-20261201/pokotycoon_easel-0.2.1.jar",
+      "sha256": "4a7c7d9d5a4b3a2e1d8c3122fc576517f48de2040a669a9326fee70bbb8b9df5",
+      "size": 1161071
     }
   ],
   "obsoleteMods": [

@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.01-wiki-trade",
+  "version": "2026.12.01-trade-quantity",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026120101,
-  "issuedAtUtc": "2026-12-01T05:21:34Z",
+  "sequence": 2026120102,
+  "issuedAtUtc": "2026-12-01T05:46:17Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "거래 화면 선표시와 한 묶음 수량 입력 추가: 우클릭으로 숫자·±1·±10·절반·전부 선택, 내 좌판은 남길 수량 조정. 여러 묶음 합산 없음. 새 수량 기능은 서버 tradeweb2 다음 재시작 적용 후 사용 가능하며 구 서버는 기존 좌클릭 거래 유지. 3초 확인 및 제안 변경 시 양쪽 준비 해제 유지. 기존 위키·글꼴·주소 처리·내장 모드·별도 모드·리소스팩 그대로, 스토리 제외. 게임과 런처를 완전히 종료하고 다시 실행하세요.",
     "위키 서식지 표시·안전 거래 WebGUI 추가, 거래 배경을 메인 메뉴와 같은 전체 반투명으로 통일. 수동설치에서 사용자 실행 확인한 동일 본체. 거래 웹 화면은 대응 서버 적용 후 메인 메뉴를 한 번 열고 이용하세요. 기존 글꼴·주소 처리·내장 모드·외부 UI·악기 1.2.3·이젤 0.2.4·리소스팩 유지, 스토리 제외. 게임과 런처를 완전히 종료한 뒤 다시 실행하세요.",
     "WebGUI 주소 처리 정규식 오류 수정. 수동설치에서 사용자 동작 확인한 동일 클라이언트. 스토리 모드 제외 상태 유지, 기존 치장 UI·악기·음악·리소스 및 다른 모드 보존. 게임과 런처를 완전히 종료한 뒤 다시 실행하세요.",
     "긴급 롤백: 연출 모드 추가 전 정상 배포 클라이언트로 복구. 연출 모드 제거, 기존 치장 UI·다른 모드·리소스 유지. 게임과 런처를 완전히 종료 후 다시 실행하세요.",
@@ -197,9 +198,9 @@
     },
     {
       "path": "PokotycoonClient-1.1.13.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-wiki-trade-20261201/PokotycoonClient-1.1.13.jar",
-      "sha256": "64f2d95ef6e60709da0d783add098905dca33cdc9aefb29a5953afabf81c995d",
-      "size": 139269568,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-trade-quantity-20261201/PokotycoonClient-1.1.13.jar",
+      "sha256": "dcccb22b8a363f760a5edefefcbf21fe9c8f6624223fcb6841ba0e097ab9fed4",
+      "size": 139271428,
       "required": true
     },
     {

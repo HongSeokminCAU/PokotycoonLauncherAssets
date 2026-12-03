@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.03-distortion-titles",
+  "version": "2026.12.03-christmas-nine-fishing",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026120302,
-  "issuedAtUtc": "2026-12-03T02:31:34Z",
+  "sequence": 2026120303,
+  "issuedAtUtc": "2026-12-03T03:03:08Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "크리스마스 치장 3세트(9종)·선물 장식 투명 판정 모델 추가, 낚시 판매 화면 및 입력 방어 추가. 기존 메인 클라이언트·모드·글꼴·칭호 보존. 새 치장 서버 등록/겨울 탭은 다음 기동 적용 대기. 자동 런처 전용; 수동설치·CurseForge 미변경.",
     "반전세계의 주인·유대변화 칭호 아이콘 및 업적 화면 연결 보완. 기존 12/3 통합본·모든 다른 모드·글꼴 유지. 치장 겨울 탭/크리스마스 18종 미리보기는 서버 전용 설정 리로드로 별도 반영. 수동설치·CurseForge는 미갱신. 구 스토리·배틀 교체키 14종 자동정리 추가 안 함.",
     "12/3 통합: 크리스마스 화면·메뉴, 신규 통합 웹 화면·캐시상점·배틀 교체키·연출 0.2.5-renderguard1, 낚시도감 최신 디자인 및 크리스마스·왜곡 수리검 리소스 반영. 기존 글꼴 크래시 방어·주소 처리·포코로그 원본 반환·거래 수량·클릭음·치장 보존. 악기 1.2.4·이젤 0.2.5·UI 및 음악 유지. 연동 기능은 대응 서버 적용 필요. Windows/실게임 전체 검증 미완료. 게임과 런처를 완전히 종료하고 다시 실행하세요.",
     "악기 1.2.4 혼자 합주(내 곡 2~3개 겹치기 → 같이 공연), 이젤 0.2.5 칸 선·장 번호 표시 개선. 합주 및 이젤 타격 방지는 대응 서버 모드·플러그인 적용 필요. 위키 서식지·거래 수량 개선 본체, 글꼴·음원·UI·리소스팩은 그대로 보존. 게임과 런처를 완전히 종료 후 다시 실행하세요.",
@@ -247,6 +248,13 @@
       "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-solo-easel-20261201/pokotycoon_easel-0.2.1.jar",
       "sha256": "4a7c7d9d5a4b3a2e1d8c3122fc576517f48de2040a669a9326fee70bbb8b9df5",
       "size": 1161071
+    },
+    {
+      "path": "poko_fish_sell-0.1.0.jar",
+      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/a97a6c0b494b2aebba6227ad9f1f9de874593c81/manifests/poko_fish_sell-0.1.0.jar",
+      "sha256": "227ba489d5401b03dec01687c8232ba1bfa408a305c0c94e4a24cebf4ad4dc41",
+      "size": 14937,
+      "required": true
     }
   ],
   "obsoleteMods": [
@@ -554,9 +562,9 @@
   "resourcePacks": [
     {
       "path": "PokotycoonResources.zip",
-      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/99a53c790163b8590accb29967694a7d9cc7a897/manifests/PokotycoonResources.zip",
-      "sha256": "56dd6017b49cdbbaebf3f15aa2be143e7d9c4a7462cbabec8287b02f3aa0409b",
-      "size": 16820727,
+      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/a97a6c0b494b2aebba6227ad9f1f9de874593c81/manifests/PokotycoonResources.zip",
+      "sha256": "f02b29219945aaa023423febb2d878398f4fb8e4a90cbd712cb35cede05edde1",
+      "size": 16853005,
       "required": true,
       "alwaysSelected": true,
       "incompatible": false

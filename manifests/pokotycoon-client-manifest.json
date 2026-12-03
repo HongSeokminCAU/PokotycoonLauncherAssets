@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.03-christmas-nine-fishing",
+  "version": "2026.12.03-fishing-pdc-deco",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026120303,
-  "issuedAtUtc": "2026-12-03T03:03:08Z",
+  "sequence": 2026120304,
+  "issuedAtUtc": "2026-12-03T03:40:00Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "낚시 판매 화면: 실제 Bukkit PDC 태그 인식 수정 + 기존 클릭/판매 확인 방어 유지. 파일명은 유지하여 중복 방지. 크리스마스 장식 블록 27종 pokotycoon_deco 추가(대응 서버 모드 적용 후 사용). 메인 클라이언트·리소스팩·나머지 모드 보존. 자동 런처만 배포.",
     "크리스마스 치장 3세트(9종)·선물 장식 투명 판정 모델 추가, 낚시 판매 화면 및 입력 방어 추가. 기존 메인 클라이언트·모드·글꼴·칭호 보존. 새 치장 서버 등록/겨울 탭은 다음 기동 적용 대기. 자동 런처 전용; 수동설치·CurseForge 미변경.",
     "반전세계의 주인·유대변화 칭호 아이콘 및 업적 화면 연결 보완. 기존 12/3 통합본·모든 다른 모드·글꼴 유지. 치장 겨울 탭/크리스마스 18종 미리보기는 서버 전용 설정 리로드로 별도 반영. 수동설치·CurseForge는 미갱신. 구 스토리·배틀 교체키 14종 자동정리 추가 안 함.",
     "12/3 통합: 크리스마스 화면·메뉴, 신규 통합 웹 화면·캐시상점·배틀 교체키·연출 0.2.5-renderguard1, 낚시도감 최신 디자인 및 크리스마스·왜곡 수리검 리소스 반영. 기존 글꼴 크래시 방어·주소 처리·포코로그 원본 반환·거래 수량·클릭음·치장 보존. 악기 1.2.4·이젤 0.2.5·UI 및 음악 유지. 연동 기능은 대응 서버 적용 필요. Windows/실게임 전체 검증 미완료. 게임과 런처를 완전히 종료하고 다시 실행하세요.",
@@ -251,9 +252,16 @@
     },
     {
       "path": "poko_fish_sell-0.1.0.jar",
-      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/a97a6c0b494b2aebba6227ad9f1f9de874593c81/manifests/poko_fish_sell-0.1.0.jar",
-      "sha256": "227ba489d5401b03dec01687c8232ba1bfa408a305c0c94e4a24cebf4ad4dc41",
-      "size": 14937,
+      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/69bc3ce896c5c649e4ae4a5ea32a8a00831e2d7d/manifests/poko_fish_sell-0.1.0.jar",
+      "sha256": "44809cf555969086b4150fa13bf0e87f670cb0ca88dfd586087cce03748d680e",
+      "size": 15051,
+      "required": true
+    },
+    {
+      "path": "pokotycoon_deco-0.1.0.jar",
+      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/69bc3ce896c5c649e4ae4a5ea32a8a00831e2d7d/manifests/pokotycoon_deco-0.1.0.jar",
+      "sha256": "697c0b077d71ffe529c152925de080b2d8a3e2453bd6ba5812e3e250b7eca8d8",
+      "size": 328834,
       "required": true
     }
   ],

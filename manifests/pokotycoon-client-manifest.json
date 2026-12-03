@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.03-xmas-multi-titles",
+  "version": "2026.12.03-fishing-menu",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026120305,
-  "issuedAtUtc": "2026-12-03T04:08:02Z",
+  "sequence": 2026120306,
+  "issuedAtUtc": "2026-12-03T04:17:23Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "낚시 메뉴 4카드(판매·도감·강화·상점) 추가. 낚시도감은 웹 명령으로 연결. 기존 판매 확인·연타·태그 방어 유지, 작은 화면 및 렌더 상태 복구 보완. 설치 파일명은 0.1.0 그대로(내부 0.2.1). 크리스마스 다중 교환·칭호 그림 수정과 다른 모든 모드·리소스 보존. 자동 런처만 갱신.",
     "크리스마스 다중 교환·확률표 표시, 구매 직전 상태/수량 재확인 및 기존 연결 복구 유지. 반전세계의 주인·유대변화 칭호 그림 연결 보완. 기존 모드·리소스·글꼴 보존. 다중 교환은 대응 서버 적용 필요, 구 서버는 단일 교환 유지. 자동 런처만 갱신.",
     "낚시 판매 화면: 실제 Bukkit PDC 태그 인식 수정 + 기존 클릭/판매 확인 방어 유지. 파일명은 유지하여 중복 방지. 크리스마스 장식 블록 27종 pokotycoon_deco 추가(대응 서버 모드 적용 후 사용). 메인 클라이언트·리소스팩·나머지 모드 보존. 자동 런처만 배포.",
     "크리스마스 치장 3세트(9종)·선물 장식 투명 판정 모델 추가, 낚시 판매 화면 및 입력 방어 추가. 기존 메인 클라이언트·모드·글꼴·칭호 보존. 새 치장 서버 등록/겨울 탭은 다음 기동 적용 대기. 자동 런처 전용; 수동설치·CurseForge 미변경.",
@@ -253,9 +254,9 @@
     },
     {
       "path": "poko_fish_sell-0.1.0.jar",
-      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/69bc3ce896c5c649e4ae4a5ea32a8a00831e2d7d/manifests/poko_fish_sell-0.1.0.jar",
-      "sha256": "44809cf555969086b4150fa13bf0e87f670cb0ca88dfd586087cce03748d680e",
-      "size": 15051,
+      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/100ad32b111330b6315202adbed320d4487803a4/manifests/poko_fish_sell-0.1.0.jar",
+      "sha256": "ad29dfc5ef41b9913081420f903e0d868589882d30e6b808cc2d730307cdbd26",
+      "size": 21203,
       "required": true
     },
     {

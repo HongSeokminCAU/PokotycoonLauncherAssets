@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.03-fishing-cards",
+  "version": "2026.12.06-rating-reviewed",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026120307,
-  "issuedAtUtc": "2026-12-03T05:28:51Z",
+  "sequence": 2026120601,
+  "issuedAtUtc": "2026-12-06T06:04:09Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "레이팅 화면 및 데이터 수신 수정, 경매 거래 정보와 치장 도구 화면 통합. 기타 모드·리소스팩 유지.",
     "낚싯대 강화 안내·강화 적용·낚시 상점 카드 화면 추가(내부 0.3.0). 상점 우클릭 미리보기, 작은 창 기본 화면 복귀, 카드 높이 및 렌더 상태 복구 보완. 기존 판매 안전장치·낚시 메뉴·다른 모든 모드와 리소스 유지. 자동 런처만 갱신; 게임과 런처를 완전히 종료 후 다시 실행하세요. 실게임 조작 검증은 미완료.",
     "낚시 메뉴 4카드(판매·도감·강화·상점) 추가. 낚시도감은 웹 명령으로 연결. 기존 판매 확인·연타·태그 방어 유지, 작은 화면 및 렌더 상태 복구 보완. 설치 파일명은 0.1.0 그대로(내부 0.2.1). 크리스마스 다중 교환·칭호 그림 수정과 다른 모든 모드·리소스 보존. 자동 런처만 갱신.",
     "크리스마스 다중 교환·확률표 표시, 구매 직전 상태/수량 재확인 및 기존 연결 복구 유지. 반전세계의 주인·유대변화 칭호 그림 연결 보완. 기존 모드·리소스·글꼴 보존. 다중 교환은 대응 서버 적용 필요, 구 서버는 단일 교환 유지. 자동 런처만 갱신.",
@@ -206,9 +207,9 @@
     },
     {
       "path": "PokotycoonClient-1.1.13.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-xmas-multi-titles-20261203/PokotycoonClient-1.1.13.jar",
-      "sha256": "78a1619096804013764d944c74655e0a9e5e14248c1e0393214a705fa7d2cef8",
-      "size": 149567838,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-rating-reviewed-20261206/PokotycoonClient-1.1.13.jar",
+      "sha256": "88ee1ea5b22f178267589296c2719664dbc7a62bdc5aeb00faeb32958041e5cb",
+      "size": 150075714,
       "required": true
     },
     {

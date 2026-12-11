@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.06-rating-reviewed",
+  "version": "2026.12.11-achievements-wholesong",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026120601,
-  "issuedAtUtc": "2026-12-06T06:04:09Z",
+  "sequence": 2026121101,
+  "issuedAtUtc": "2026-12-11T05:55:12Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "12/11 업적·포코로그 화면 및 칭호 리소스 갱신, 악기 내부 1.2.11 반영. 기존 글꼴·치장·다른 모드 유지. 악기 새 곡 저장은 대응 서버 악기/브리지 적용 후 사용하세요. 구 서버에서는 긴 곡·확장 드럼 정보 손실 위험이 있습니다. 서버 변경 없음. 실게임 전체 검증 미완료.",
     "레이팅 화면 및 데이터 수신 수정, 경매 거래 정보와 치장 도구 화면 통합. 기타 모드·리소스팩 유지.",
     "낚싯대 강화 안내·강화 적용·낚시 상점 카드 화면 추가(내부 0.3.0). 상점 우클릭 미리보기, 작은 창 기본 화면 복귀, 카드 높이 및 렌더 상태 복구 보완. 기존 판매 안전장치·낚시 메뉴·다른 모든 모드와 리소스 유지. 자동 런처만 갱신; 게임과 런처를 완전히 종료 후 다시 실행하세요. 실게임 조작 검증은 미완료.",
     "낚시 메뉴 4카드(판매·도감·강화·상점) 추가. 낚시도감은 웹 명령으로 연결. 기존 판매 확인·연타·태그 방어 유지, 작은 화면 및 렌더 상태 복구 보완. 설치 파일명은 0.1.0 그대로(내부 0.2.1). 크리스마스 다중 교환·칭호 그림 수정과 다른 모든 모드·리소스 보존. 자동 런처만 갱신.",
@@ -207,9 +208,9 @@
     },
     {
       "path": "PokotycoonClient-1.1.13.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-rating-reviewed-20261206/PokotycoonClient-1.1.13.jar",
-      "sha256": "88ee1ea5b22f178267589296c2719664dbc7a62bdc5aeb00faeb32958041e5cb",
-      "size": 150075714,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-achievements-wholesong-20261211/PokotycoonClient-1.1.13.jar",
+      "sha256": "9449f1072056e4d7ed106f66e4520974fcddb15eb6e19b575920b8e57f3c14a3",
+      "size": 150100326,
       "required": true
     },
     {
@@ -235,9 +236,9 @@
     },
     {
       "path": "pokotycoon_instruments-1.1.1.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-solo-easel-20261201/pokotycoon_instruments-1.1.1.jar",
-      "sha256": "e2c8136e0902c355bf5b117708fb3ce56f49613b4432594ab58ca657df098f28",
-      "size": 22234359,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-achievements-wholesong-20261211/pokotycoon_instruments-1.1.1.jar",
+      "sha256": "c0633fa383244b2da1a0291f4a8cb04b089d088486df2bc6e1f934ab0cd35c44",
+      "size": 23299694,
       "required": true
     },
     {
@@ -574,9 +575,9 @@
   "resourcePacks": [
     {
       "path": "PokotycoonResources.zip",
-      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/a97a6c0b494b2aebba6227ad9f1f9de874593c81/manifests/PokotycoonResources.zip",
-      "sha256": "f02b29219945aaa023423febb2d878398f4fb8e4a90cbd712cb35cede05edde1",
-      "size": 16853005,
+      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/646f56d695c1ed5bba487f1b3ad416ad095347ee/manifests/PokotycoonResources.zip",
+      "sha256": "20e3a35fcb4c14c3d16dbe907166a4535688914d13c30f2d743e6d73fb167388",
+      "size": 16852364,
       "required": true,
       "alwaysSelected": true,
       "incompatible": false

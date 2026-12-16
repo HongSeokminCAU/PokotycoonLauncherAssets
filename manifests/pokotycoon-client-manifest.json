@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.11-achievements-wholesong",
+  "version": "2026.12.16-instruments-1.2.12",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026121101,
-  "issuedAtUtc": "2026-12-11T05:55:12Z",
+  "sequence": 2026121601,
+  "issuedAtUtc": "2026-12-16T05:02:30Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "12/16 악기 1.2.12: 낮은 도1, 음표별 주법, 6음 연주와 드럼 음색 4종을 반영했습니다. 서버 업데이트 전에는 새 주법·낮은 도1이 들어간 곡의 저장이 제한되고, 5~6음 동시 연주는 다른 사람에게 들리지 않을 수 있습니다. 그동안은 4음 이내로 연주해 주세요.",
     "12/11 업적·포코로그 화면 및 칭호 리소스 갱신, 악기 내부 1.2.11 반영. 기존 글꼴·치장·다른 모드 유지. 악기 새 곡 저장은 대응 서버 악기/브리지 적용 후 사용하세요. 구 서버에서는 긴 곡·확장 드럼 정보 손실 위험이 있습니다. 서버 변경 없음. 실게임 전체 검증 미완료.",
     "레이팅 화면 및 데이터 수신 수정, 경매 거래 정보와 치장 도구 화면 통합. 기타 모드·리소스팩 유지.",
     "낚싯대 강화 안내·강화 적용·낚시 상점 카드 화면 추가(내부 0.3.0). 상점 우클릭 미리보기, 작은 창 기본 화면 복귀, 카드 높이 및 렌더 상태 복구 보완. 기존 판매 안전장치·낚시 메뉴·다른 모든 모드와 리소스 유지. 자동 런처만 갱신; 게임과 런처를 완전히 종료 후 다시 실행하세요. 실게임 조작 검증은 미완료.",
@@ -236,9 +237,9 @@
     },
     {
       "path": "pokotycoon_instruments-1.1.1.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-achievements-wholesong-20261211/pokotycoon_instruments-1.1.1.jar",
-      "sha256": "c0633fa383244b2da1a0291f4a8cb04b089d088486df2bc6e1f934ab0cd35c44",
-      "size": 23299694,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-instruments-1212-20261216/pokotycoon_instruments-1.1.1.jar",
+      "sha256": "9e252cd50409ddebd6c22e88f9708e4551d08f4d2cd62dc15b5013f09941cf35",
+      "size": 23545722,
       "required": true
     },
     {

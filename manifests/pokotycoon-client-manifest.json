@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.18-winter-island",
+  "version": "2026.12.18-instruments-1.2.14",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026121802,
-  "issuedAtUtc": "2026-12-18T05:22:32Z",
+  "sequence": 2026121803,
+  "issuedAtUtc": "2026-12-18T05:35:44Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "악기 1.2.14: 메로엣타 스튜디오의 악보 보기와 칸 보기에서 마디를 선택해 복사하고 붙여넣을 수 있습니다. 붙여넣은 구간은 다음 편집이나 마디 선택 전에 되돌릴 수 있습니다.",
     "겨울 치장 8종과 기존 치장 개선, 자시안·자마젠타·가이오가·그란돈의 전용 도구 장착 시 필드 외형, 연주자별 악기 음색을 반영했습니다. 새 기능은 각 서버에 패치가 적용되면 이용할 수 있습니다.",
     "악기 1.2.13에서 리얼 드럼의 하프 오픈햇, 페달 하이햇, 라이드 벨, 림샷 음색을 교체하고 크래시 1·2·3의 음량을 약 3dB 높였습니다.",
     "12/16 악기 1.2.12: 낮은 도1, 음표별 주법, 6음 연주와 드럼 음색 4종을 반영했습니다. 서버 업데이트 전에는 새 주법·낮은 도1이 들어간 곡의 저장이 제한되고, 5~6음 동시 연주는 다른 사람에게 들리지 않을 수 있습니다. 그동안은 4음 이내로 연주해 주세요.",
@@ -239,9 +240,9 @@
     },
     {
       "path": "pokotycoon_instruments-1.1.1.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-winter-island-20261218/pokotycoon_instruments-1.1.1.jar",
-      "sha256": "ee51197cc33092de30a9312783f71662e78a5295b37a6ca159aa673f544aed85",
-      "size": 23672252,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-instruments-1214-20261218/pokotycoon_instruments-1.1.1.jar",
+      "sha256": "e77d3b2a4601d5241eb3a859b2fb17c06d29bbb8f3a63b81196ecf594a126eb8",
+      "size": 23674947,
       "required": true
     },
     {

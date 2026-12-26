@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.26-pokobattle-arceus",
+  "version": "2026.12.26-pokobattle-local",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026122601,
-  "issuedAtUtc": "2026-12-26T06:02:01Z",
+  "sequence": 2026122602,
+  "issuedAtUtc": "2026-12-26T06:32:33Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "포코배틀 1.0.3.2: 지원 서버에서 클라이언트가 전투 연출을 처리합니다. 레이드는 기존 연출을 유지합니다.",
     "포코배틀 1.0.3.1을 클라이언트에 내장하고 아르세우스 금관·지팡이·부츠를 새 디자인으로 교체했습니다. 전투 연출은 대응 서버에서 활성화됩니다.",
     "하나리그 N·게치스 연출, 섬 랭킹 눈여아 착용 미리보기, 업적 칭호 아이콘과 스타터 도구·낚싯대·꽃 도구 리소스를 반영했습니다. 서버 연동 기능은 해당 서버에서 적용 후 이용할 수 있습니다.",
     "악기 1.2.14: 메로엣타 스튜디오의 악보 보기와 칸 보기에서 마디를 선택해 복사하고 붙여넣을 수 있습니다. 붙여넣은 구간은 다음 편집이나 마디 선택 전에 되돌릴 수 있습니다.",
@@ -214,9 +215,9 @@
     },
     {
       "path": "PokotycoonClient-1.1.13.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-pokobattle-arceus-20261226/PokotycoonClient-1.1.13.jar",
-      "sha256": "458fb69c3e5798803da4f1450baff30e2ee11fd341e0bc4474adb32fc70a7691",
-      "size": 154025150,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-pokobattle-local-20261226/PokotycoonClient-1.1.13.jar",
+      "sha256": "a4e479d7350495516b9ed2541aaddbc8c07db337945b843bed62ae9b34af0f32",
+      "size": 153960459,
       "required": true
     },
     {

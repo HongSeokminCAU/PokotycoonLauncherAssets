@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.29-battle-instruments",
+  "version": "2026.12.30-instruments-1.2.17",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026122901,
-  "issuedAtUtc": "2026-12-29T04:30:08Z",
+  "sequence": 2026123001,
+  "issuedAtUtc": "2026-12-30T13:38:31Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "악기 1.2.17: 피아노와 일렉 기타의 잔향을 살리고, 플루트 등 길이 지정 음의 끝처리와 화음 미리듣기를 개선했습니다. 드럼 크래시 2 음원을 교체했습니다.",
     "포코배틀 1.0.3.5 대형 포켓몬 시야·기술 연출 보정, 전설도감 등록 안내, 악기 1.2.16 마디 편집·음 길이·템포 개선. 주변 연출과 최대 4초 중계는 지원 서버 적용 후 동작합니다.",
     "포코배틀 1.0.3.2: 지원 서버에서 클라이언트가 전투 연출을 처리합니다. 레이드는 기존 연출을 유지합니다.",
     "포코배틀 1.0.3.1을 클라이언트에 내장하고 아르세우스 금관·지팡이·부츠를 새 디자인으로 교체했습니다. 전투 연출은 대응 서버에서 활성화됩니다.",
@@ -244,9 +245,9 @@
     },
     {
       "path": "pokotycoon_instruments-1.1.1.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-battle-instruments-20261229/pokotycoon_instruments-1.1.1.jar",
-      "sha256": "3bed1977fde807a69657476ae08a4adb8b87f4b542f6c4073d91296eda190fd4",
-      "size": 23678418,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-instruments-1217-20261230/pokotycoon_instruments-1.1.1.jar",
+      "sha256": "feb5524d106a15b646a3283100df83bddb11a661eb350fae7694f93f3a6e697c",
+      "size": 23687679,
       "required": true
     },
     {

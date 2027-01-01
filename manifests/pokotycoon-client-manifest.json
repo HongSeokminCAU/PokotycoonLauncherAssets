@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2026.12.30-instruments-1.2.17",
+  "version": "2027.01.01-life-notice-mecha",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2026123001,
-  "issuedAtUtc": "2026-12-30T13:38:31Z",
+  "sequence": 2027010101,
+  "issuedAtUtc": "2027-01-01T05:20:40Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "낚시·농사 강화 화면과 도감, 후원 안내와 위키, 메카번치코 및 배틀 모드를 업데이트했습니다. 강화 기능은 해당 서버 업데이트 후 이용할 수 있습니다. 섬 시즌 보상용 새해 복주머니 치장 4종의 리소스를 추가했습니다.",
     "악기 1.2.17: 피아노와 일렉 기타의 잔향을 살리고, 플루트 등 길이 지정 음의 끝처리와 화음 미리듣기를 개선했습니다. 드럼 크래시 2 음원을 교체했습니다.",
     "포코배틀 1.0.3.5 대형 포켓몬 시야·기술 연출 보정, 전설도감 등록 안내, 악기 1.2.16 마디 편집·음 길이·템포 개선. 주변 연출과 최대 4초 중계는 지원 서버 적용 후 동작합니다.",
     "포코배틀 1.0.3.2: 지원 서버에서 클라이언트가 전투 연출을 처리합니다. 레이드는 기존 연출을 유지합니다.",
@@ -217,9 +218,9 @@
     },
     {
       "path": "PokotycoonClient-1.1.13.jar",
-      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-battle-instruments-20261229/PokotycoonClient-1.1.13.jar",
-      "sha256": "d02cfade7e24a468a2331ce64bd2ea5c1398a40799f0a81f39c7726c2bea3ac2",
-      "size": 153978019,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-life-notice-20270101/PokotycoonClient-1.1.13.jar",
+      "sha256": "c10c3768b4bfc33eeded1af6628eec1c58f2d51ec7dd783d2b6bb2b2a6c431b9",
+      "size": 156265585,
       "required": true
     },
     {
@@ -266,9 +267,9 @@
     },
     {
       "path": "poko_fish_sell-0.1.0.jar",
-      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/f7bb7c628d29e389b00dca166ee679d2aebf68ba/manifests/poko_fish_sell-0.1.0.jar",
-      "sha256": "7e5735a87a3864361bedfd0ba2e0504096a331c9340be7308996790b7585c1cd",
-      "size": 32173,
+      "url": "https://github.com/HongSeokminCAU/PokotycoonLauncherAssets/releases/download/pokotycoon-life-notice-20270101/poko_fish_sell-0.1.0.jar",
+      "sha256": "3873898ef4a5cdc020ed3eb8c795738413bf3abd687db5b5deb8c367f12ebdff",
+      "size": 4479294,
       "required": true
     },
     {
@@ -584,9 +585,9 @@
   "resourcePacks": [
     {
       "path": "PokotycoonResources.zip",
-      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/0424d820bfa451b42772b0092f1951c62a7f8d2d/manifests/PokotycoonResources.zip",
-      "sha256": "fbdcfd007d7c8cbb77a8afc775cfe8e9ba9fa7c270268830e7edd88f1fa7aa01",
-      "size": 17787203,
+      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/c2f8ea43c5e6b8ceddba6e337cbca560a1bc33ab/manifests/PokotycoonResources.zip",
+      "sha256": "ac638e7381a03431286ffb0337b035502508d8c5778348f89e6d6480b769a433",
+      "size": 17757326,
       "required": true,
       "alwaysSelected": true,
       "incompatible": false

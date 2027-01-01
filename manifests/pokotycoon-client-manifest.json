@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
   "packId": "pixelmon-classic",
-  "version": "2027.01.01-seasons-farm",
+  "version": "2027.01.01-fishing-confirm",
   "title": "PokoTycoon Client Pack",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.230",
   "mandatory": true,
   "deleteUnlisted": false,
-  "sequence": 2027010104,
-  "issuedAtUtc": "2027-01-01T09:59:02Z",
+  "sequence": 2027010105,
+  "issuedAtUtc": "2027-01-01T10:22:01Z",
   "signatureAlgorithm": "",
   "signature": "",
   "changelog": [
+    "낚싯대 강화서 3종 구매와 낚시 상점의 구름상자·스킨 뽑기권 교환, 뽑기권 사용 전에 확인창을 추가했습니다. 불완전한 내구도 무한 강화서의 이름과 성공 확률도 표시합니다.",
     "섬 시즌 2~4 보상 치장 12종을 추가하고, 농사 강화 미리보기와 확인창에서 괭이·도끼별 추가 수확 작물을 확인할 수 있도록 했습니다. 작물별 추가 수확은 각 서버 패치 후 적용됩니다.",
     "낚시 판매 화면 우선 열기, 탭 이동 시 중복 클릭음 완화, 도감에서 이전 탭 복귀, 농사·낚시 강화 미리보기와 화면 여백을 개선했습니다. 꽃잎 수확 대상 확대와 도구 없이 결정 교환은 서버 패치 후 적용됩니다.",
     "농사 강화 비용 확인 화면과 내구성 표시를 추가했습니다. 위키에서 농사 1강 조건, 풍요의 꽃잎 획득 방법, 고급 낚싯대 강화서 교환 비용을 바로잡았습니다. 강화 기능은 해당 서버에 적용된 뒤 이용할 수 있습니다.",
@@ -270,9 +271,9 @@
     },
     {
       "path": "poko_fish_sell-0.1.0.jar",
-      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/9ff124be7e7dacd2954438836c70e41ad6ee1448/manifests/poko_fish_sell-0.1.0.jar",
-      "sha256": "d8ca5110435684d8bf33aad0d30883caba311315b4dbb9752719378993ec73ea",
-      "size": 4487603,
+      "url": "https://raw.githubusercontent.com/HongSeokminCAU/PokotycoonLauncherAssets/55315801cc894c117a95a81d30e55a4a980ca174/manifests/poko_fish_sell-0.1.0.jar",
+      "sha256": "fab11cc5356a8ffdb19ff0d84120766ef13f14b4452f722a2352853d51e1640c",
+      "size": 4493049,
       "required": true
     },
     {
